@@ -24,4 +24,4 @@ The project focuses on a user-friendly interface for an online cooking academy. 
 3. Feel free to explore the layers and components used in this design.
 
 ---
-*Created for the [Your Academy Name] Assignment.*
+*Created for the Dev-Learner-Academy  Assignment.*
